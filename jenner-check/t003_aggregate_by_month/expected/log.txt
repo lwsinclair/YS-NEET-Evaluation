@@ -1,0 +1,26 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA benefit_spells
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote benefit_spells (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA errors monthly_days
+
+NOTE: Multi-output DATA step splits stream into: errors monthly_days
+
+NOTE: Read 3 rows from benefit_spells.
+NOTE: Wrote errors (0 rows, 15 columns).
+NOTE: Wrote monthly_days (5 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=monthly_days
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables

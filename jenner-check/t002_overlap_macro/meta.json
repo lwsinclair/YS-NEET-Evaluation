@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_overlap_macro",
+  "source_file": "STAND_macro_new.sas",
+  "source_blob_sha": "a5829f4d7b44fbce129e6204ab5846322e9d47b4",
+  "source_commit": "492dff3ebfc76088064fdc3ec2c56a2356c75311",
+  "tier": "real_data",
+  "notes": "Caller for the %OVERLAP macro (verbatim from STAND_macro_new.sas), which removes overlapping spell coverage by keeping the earlier spell and pushing out later ones. Exercised on 7 mock spell records spanning disjoint, fully-contained and partially-overlapping cases; the PROC SQL summary shows person 2's contained spell removed (2 -> 1)."
+}

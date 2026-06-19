@@ -1,0 +1,35 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA spells
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote spells (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=spells
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 7 rows from spells.
+NOTE: Wrote spells (7 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA spells_OR deletes
+
+NOTE: Multi-output DATA step splits stream into: spells_OR deletes
+
+NOTE: Read 7 rows from spells.
+NOTE: Wrote spells_OR (6 rows, 8 columns).
+NOTE: Wrote deletes (1 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=deletes
+
+NOTE: PROC PRINT completed: 1 observations printed, 7 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

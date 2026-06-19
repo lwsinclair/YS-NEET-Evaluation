@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_formats_apply",
+  "source_file": "FORMATS_new.sas",
+  "source_blob_sha": "14072cbc06f7f8e8e1d3d951e42d50f30fc0f469",
+  "source_commit": "492dff3ebfc76088064fdc3ec2c56a2356c75311",
+  "tier": "real_data",
+  "notes": "Ships four PROC FORMAT value maps from FORMATS_new.sas (benefit $bennewgp, NCEA attainment ha_grp, school-intervention interv_grp, education-level $BDD_edu) and applies them via PROC FREQ to 8 sample youth records. $BDD_edu char labels were quoted (and the OTHER=. label set to blank) so the char-format definition parses; grouping logic unchanged."
+}

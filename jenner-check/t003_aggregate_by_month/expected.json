@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-19T03:54:08Z",
+  "_captured_run_id": "r_019ede038f2874e3969cf381828f17c2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Read 3 rows from benefit_spells.",
+    "Wrote monthly_days (5 rows",
+    "PROC PRINT completed: 5 observations printed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_aggregate_by_month",
+  "source_file": "STAND_macro_new.sas",
+  "source_blob_sha": "a5829f4d7b44fbce129e6204ab5846322e9d47b4",
+  "source_commit": "492dff3ebfc76088064fdc3ec2c56a2356c75311",
+  "tier": "real_data",
+  "notes": "Caller for %aggregate_by_month and its helper %spells_days_calc (both verbatim from STAND_macro_new.sas). Spreads 3 mock benefit spells across the 2016 calendar months they touch, reporting in-window days and gross earnings per month. Day counts verified including the 2016 leap-year February (29 days)."
+}

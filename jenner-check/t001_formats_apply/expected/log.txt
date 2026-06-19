@@ -1,0 +1,31 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $bennewgp defined (23 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT ha_grp defined (20 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT interv_grp defined (25 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $BDD_edu defined (14 ranges).
+NOTE: DATA youth
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote youth (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_ben_code.spec.json
+NOTE: ODS plot written: freq_ha_code.spec.json
+NOTE: ODS plot written: freq_interv_code.spec.json
+NOTE: ODS plot written: freq_edu_code.spec.json
+NOTE: PROC FREQ statement used.
